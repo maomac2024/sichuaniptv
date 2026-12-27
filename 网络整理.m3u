@@ -1,3 +1,4 @@
+#EXTM3U
 #EXTINF:-1 tvg-name="cctv1" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv1.png" group-title="央视-MCP",cctv1-MCP
 https://free.ottiptv.cc/mcp/cctv1.m3u8?userid=5621913601&sign=e1996c7c3ae32f354b3277ebe9c151c36e6cda49d9ad81c09c6f237397a14bb60d449676414b95774ed3c6e02762b453434b42e21a594a5e47d6cda17be9f0280b2e235cb3fae3f2607fdeeed2&auth_token=fbe94e62e7e99c001f3f787a1ebe5121
 #EXTINF:-1 tvg-name="cctv2" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv2.png" group-title="央视-MCP",cctv2-MCP
@@ -182,7 +183,6 @@ https://free.ottiptv.cc/mcp/cgtnfrav3asfhd.m3u8?userid=5621913601&sign=fb4c5edba
 https://free.ottiptv.cc/mcp/cgtnspav3asfhd.m3u8?userid=5621913601&sign=c296a7ea078855cc17c97c86f17b6c22be0c6cdf9ed0fb0422f2072b8239ced30699055d8754b3d76cd3f3bfd506bfdd18361cbd62350d583352fe38d70f645ac96592af64fd0c398731af95475fcba54ddd2df068f8&auth_token=fbe94e62e7e99c001f3f787a1ebe5121
 #EXTINF:-1 tvg-name="CGTNALBY-AV3A" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CGTNALBY.png" group-title="AV3A频道",CGTNALBY-AV3A
 https://free.ottiptv.cc/mcp/cgtnarav3asfhd.m3u8?userid=5621913601&sign=bc0049763caff38d709f439b2ecd6ef09fe8a56dbac32a9c82d6c7a1d67b4d77ecfd66339eb392f10cf7fec42bdcbd8a6a4ad7b5a365e75e15a47350810a6555bcdc9db20eae62b4b9970eb1d135a9ef50a5b5969392&auth_token=fbe94e62e7e99c001f3f787a1ebe5121
-
 #EXTM3U x-tvg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz"
 #EXTINF:-1 group-title="4k卫视" tvg-name="湖南卫视4K" tvg-logo="https://epg.112114.xyz/logo/湖南卫视4K.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",湖南卫视4K
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
